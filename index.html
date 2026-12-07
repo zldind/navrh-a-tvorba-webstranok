@@ -3,303 +3,261 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#F8FAFC">
-    <meta name="description" content="Starému nábytku vraciame krásu a život. Pozrite si ukážky renovácií a pošlite nám fotografie na úvodné nacenenie.">
-    <title>Dielňa Druhý život — renovácia nábytku</title>
+    <meta name="theme-color" content="#0F172A">
+    <meta name="description" content="Dielňa Druhý život v Žiline s citom renovuje drevený nábytok. Pošlite fotografiu a získajte nezáväzný orientačný odhad.">
+    <title>Druhý život — poctivá renovácia nábytku v Žiline</title>
     <link rel="preconnect" href="https://images.unsplash.com">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
     <a class="skip-link" href="#obsah">Preskočiť na obsah</a>
-
     <header class="site-header">
       <div class="container header-inner">
-        <a class="brand" href="#uvod" aria-label="Dielňa Druhý život, úvod">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 32 32" fill="none"><path d="M7 23.5 16 7l9 16.5H7Z" stroke="currentColor" stroke-width="1.7"/><path d="M12 23.5 16 16l4 7.5" stroke="currentColor" stroke-width="1.7"/></svg>
-          </span>
+        <a class="brand" href="#uvod" aria-label="Druhý život, úvod">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M8 31 20 8l12 23H8Z" stroke="currentColor" stroke-width="1.7"/><path d="m14 31 6-12 6 12" stroke="currentColor" stroke-width="1.7"/></svg></span>
           <span>Druhý život<span class="brand-period">.</span><small>REŠTAURÁTORSKÁ DIELŇA</small></span>
         </a>
-
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
-          <span class="menu-toggle-label">Menu</span>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Otvoriť navigáciu">
           <span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span></span>
         </button>
-
         <nav class="main-nav" id="main-nav" aria-label="Hlavná navigácia">
-          <a href="#uvod">Úvod</a>
-          <a href="#dopyt">Dopyt</a>
-          <a href="#galeria">Galéria</a>
-          <a href="#partneri">B2B</a>
+          <a href="#premeny">Pred a po</a>
+          <a href="#proces">Proces</a>
+          <a href="#dopyt">Kalkulačka dopytu</a>
+          <a href="#architekti">Pre architektov</a>
+          <a href="#faq">FAQ</a>
+          <a class="nav-cta" href="#dopyt">Naceniť z fotky <span aria-hidden="true">↗</span></a>
+          <button class="theme-toggle" type="button" aria-label="Prepnúť na tmavý režim" aria-pressed="false" title="Prepnúť na tmavý režim">
+            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <span class="theme-label">Tmavý režim</span>
+          </button>
         </nav>
       </div>
+      <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
     </header>
 
     <main id="obsah">
       <section class="hero" id="uvod" aria-labelledby="hero-title">
         <div class="container hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> Poctivá práca. Zachovaný príbeh.</p>
-            <h1 id="hero-title">Drevo, ktoré<br>si zaslúži <span>druhý život.</span></h1>
-            <p class="hero-description">Renovujeme a reštaurujeme nábytok, ku ktorému sa viažu spomienky. Citlivo, ručne a s rešpektom k pôvodnému remeslu.</p>
+            <p class="eyebrow"><span class="eyebrow-mark"></span> Remeslo s úctou k príbehom</p>
+            <h1 id="hero-title">Drevo, ktoré si zaslúži <span>druhý život.</span></h1>
+            <p class="hero-description">Poctivo a ručne reštaurujeme drevený nábytok. Zachovávame jeho charakter, opravujeme to, čo si zaslúži opravu, a tvoríme priestor pre ďalšie generácie.</p>
             <div class="hero-actions">
               <a class="button button-primary" href="#dopyt">Naceniť renováciu z fotky <span aria-hidden="true">↗</span></a>
-              <a class="quiet-link" href="#galeria">Pozrieť ukážky <span aria-hidden="true">↓</span></a>
+              <a class="button button-quiet" href="#premeny">Pozrieť premeny <span aria-hidden="true">↓</span></a>
             </div>
-            <div class="hero-note">
-              <span class="hero-note-icon" aria-hidden="true">✳</span>
-              <p>Začnime fotografiou.<br><strong>Úvodný odhad bez návštevy dielne.</strong></p>
+            <div class="trust-stats" aria-label="Skúsenosti dielne">
+              <div><strong>12<span>+</span></strong><span>rokov praxe</span></div>
+              <div><strong>340<span>+</span></strong><span>zachránených kusov</span></div>
+              <div><strong>24</strong><span>mesiacov záruky</span></div>
             </div>
           </div>
-
-          <div class="hero-image-wrap">
-            <img class="hero-image" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85" alt="Drevený nábytok a prírodné materiály v pokojnom interiéri" fetchpriority="high">
-            <div class="image-note">
-              <span class="image-note-icon" aria-hidden="true">↗</span>
-              <span>Každý kus má<br>svoj vlastný príbeh.</span>
-            </div>
-            <span class="image-index" aria-hidden="true">DIELŇA / 01</span>
+          <div class="hero-visual">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=88" alt="Svetlý interiér s dreveným nábytkom a prírodnými materiálmi" fetchpriority="high">
+            <span class="hero-image-caption"><span></span> DREVO · REMESLO · ČAS</span>
+            <div class="floating-note"><span class="floating-note-icon" aria-hidden="true">✳</span><span><strong>Prírodné oleje</strong><small>Osmo &amp; včelí vosk</small></span></div>
+            <span class="hero-index" aria-hidden="true">DIELŇA / ŽILINA</span>
           </div>
         </div>
-        <div class="hero-bottomline" aria-hidden="true"><span>RENOVÁCIA NÁBYTKU</span><span>RUČNÉ REMESLO&nbsp; · &nbsp;ŠETRNÉ MATERIÁLY</span><span>01 — 04</span></div>
+        <div class="hero-bottomline"><span>RENOVÁCIA NÁBYTKU</span><span>POCTIVÉ RUČNÉ REMESLO</span><span>01 — 04</span></div>
       </section>
 
-      <section class="intro-strip" aria-label="O dielni">
-        <div class="container intro-strip-inner">
-          <p>Nie všetko staré treba vymeniť.</p>
-          <span aria-hidden="true">✳</span>
-          <p>Niekedy stačí vrátiť tomu, čo už máme, jeho krásu.</p>
-          <a href="#postup">Ako pracujeme <span aria-hidden="true">↗</span></a>
-        </div>
+      <section class="intro-strip" aria-label="Filozofia dielne">
+        <div class="container intro-strip-inner"><p>Nie všetko staré treba vymeniť.</p><span aria-hidden="true">✳</span><p>Niekedy stačí vrátiť tomu, čo už máme, jeho krásu.</p><a href="#proces">Spoznajte náš postup <span aria-hidden="true">↗</span></a></div>
       </section>
 
-      <section class="section portfolio" id="galeria" aria-labelledby="portfolio-title">
+      <section class="section portfolio" id="premeny" aria-labelledby="portfolio-title">
         <div class="container">
           <div class="section-heading">
-            <div>
-              <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> Pred a po</p>
-              <h2 id="portfolio-title">Krása, ktorá<br>sa <span>nestratila.</span></h2>
-            </div>
-            <div class="section-heading-aside">
-              <p>Každý kus si vyžaduje iný prístup. Pozrite si ukážky toho, čo dokáže trpezlivá práca a cit pre detail.</p>
-              <span class="section-count">01 <i></i> 03</span>
-            </div>
+            <div><p class="eyebrow"><span class="eyebrow-mark"></span> Pred a po</p><h2 id="portfolio-title">Každý kus má<br><span>svoj príbeh.</span></h2></div>
+            <p class="section-intro">Posuňte jazdec a pozrite sa, ako citlivá práca s drevom mení jeho vzhľad. Vyberáme postup, ktorý rešpektuje materiál aj jeho pôvod.</p>
           </div>
-
-          <div class="filter-row" role="group" aria-label="Filtrovať ukážky podľa typu nábytku">
-            <span class="filter-label">ZOBRAZIŤ:</span>
+          <div class="filter-row" role="group" aria-label="Filtrovať projekty podľa typu nábytku">
+            <span class="filter-label">KATEGÓRIA</span>
             <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Všetko</button>
             <button class="filter-button" type="button" data-filter="stolicky" aria-pressed="false">Stoličky</button>
             <button class="filter-button" type="button" data-filter="stoly" aria-pressed="false">Stoly</button>
             <button class="filter-button" type="button" data-filter="komody" aria-pressed="false">Komody</button>
           </div>
-
           <div class="portfolio-grid">
-            <article class="work-card" data-category="stolicky">
-              <div class="work-image work-image-tall">
-                <img class="work-photo work-photo-before" src="https://images.unsplash.com/photo-1598300056393-4aac492f4344?auto=format&fit=crop&w=1000&q=85" alt="" aria-hidden="true" loading="lazy">
-                <img class="work-photo work-photo-after" src="https://images.unsplash.com/photo-1598300056393-4aac492f4344?auto=format&fit=crop&w=1000&q=85" alt="Ilustračná fotografia drevenej stoličky" loading="lazy">
-                <span class="work-label">UKÁŽKOVÝ PRÍPAD&nbsp; 01</span>
-                <input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Porovnanie stoličky pred renováciou a po nej">
-                <span class="compare-label compare-label-before">PRED</span><span class="compare-label compare-label-after">PO</span><span class="compare-divider" aria-hidden="true"></span>
-                <span class="work-number">01</span>
-              </div>
-              <div class="work-meta"><div><p class="work-type">STOLIČKA&nbsp; · &nbsp;OBNOVA POVRCHU</p><h3>Späť k prirodzenému drevu</h3></div><span class="work-arrow" aria-hidden="true">↗</span></div>
-              <p class="technique-tag"><span></span> Ručné brúsenie · prírodný včelí vosk</p>
-            </article>
-
-            <article class="work-card work-card-offset" data-category="stoly">
+            <article class="work-card" data-category="stolicky" data-case="chair">
               <div class="work-image">
-                <img class="work-photo work-photo-before" src="https://images.unsplash.com/photo-1538688423619-a81d3f23454b?auto=format&fit=crop&w=1000&q=85" alt="" aria-hidden="true" loading="lazy">
-                <img class="work-photo work-photo-after" src="https://images.unsplash.com/photo-1538688423619-a81d3f23454b?auto=format&fit=crop&w=1000&q=85" alt="Ilustračná fotografia dreveného jedálenského stola" loading="lazy">
-                <span class="work-label">UKÁŽKOVÝ PRÍPAD&nbsp; 02</span>
-                <input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Porovnanie jedálenského stola pred renováciou a po nej">
-                <span class="compare-label compare-label-before">PRED</span><span class="compare-label compare-label-after">PO</span><span class="compare-divider" aria-hidden="true"></span>
-                <span class="work-number">02</span>
+                <img class="work-photo work-photo-before" src="https://images.unsplash.com/photo-1598300056393-4aac492f4344?auto=format&fit=crop&w=1000&q=85" alt="Drevené kreslo pred obnovou povrchu" loading="lazy">
+                <img class="work-photo work-photo-after" src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=1000&q=85" alt="Obnovené drevené kreslo s hladkým povrchom" loading="lazy">
+                <span class="compare-label compare-label-before">PRED</span><span class="compare-label compare-label-after">PO</span>
+                <span class="compare-divider" aria-hidden="true"></span><input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Porovnanie kresla Halabala pred renováciou a po nej">
               </div>
-              <div class="work-meta"><div><p class="work-type">JEDÁLENSKÝ STÔL&nbsp; · &nbsp;RENOVÁCIA</p><h3>Stôl pripravený na ďalšie roky</h3></div><span class="work-arrow" aria-hidden="true">↗</span></div>
-              <p class="technique-tag"><span></span> Oprava dyhy · olejová povrchová úprava</p>
+              <div class="work-meta"><div><p class="work-type">STOLIČKY · ZACHOVANIE CHARAKTERU</p><h3>Kreslo Halabala – návrat k pôvodnému buku</h3></div><span class="work-arrow" aria-hidden="true">↗</span></div>
+              <p class="technique-tag"><span></span> Ručné brúsenie + tvrdý voskový olej</p>
+              <button class="case-study-trigger" type="button" data-case-open="chair">Detail realizácie <span aria-hidden="true">↗</span></button>
             </article>
-
-            <article class="work-card" data-category="komody">
-              <div class="work-image work-image-tall">
-                <img class="work-photo work-photo-before" src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85" alt="" aria-hidden="true" loading="lazy">
-                <img class="work-photo work-photo-after" src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85" alt="Ilustračná fotografia dreveného nábytku" loading="lazy">
-                <span class="work-label">UKÁŽKOVÝ PRÍPAD&nbsp; 03</span>
-                <input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Porovnanie komody pred renováciou a po nej">
-                <span class="compare-label compare-label-before">PRED</span><span class="compare-label compare-label-after">PO</span><span class="compare-divider" aria-hidden="true"></span>
-                <span class="work-number">03</span>
+            <article class="work-card" data-category="stoly" data-case="table">
+              <div class="work-image">
+                <img class="work-photo work-photo-before" src="https://images.unsplash.com/photo-1604578762246-41134e37f9cc?auto=format&fit=crop&w=1000&q=85" alt="Masívny drevený jedálenský stôl pred obnovou povrchu" loading="lazy">
+                <img class="work-photo work-photo-after" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Jedálenský stôl po obnove prírodného povrchu" loading="lazy">
+                <span class="compare-label compare-label-before">PRED</span><span class="compare-label compare-label-after">PO</span>
+                <span class="compare-divider" aria-hidden="true"></span><input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Porovnanie jedálenského stola pred renováciou a po nej">
               </div>
-              <div class="work-meta"><div><p class="work-type">KOMODA&nbsp; · &nbsp;ŠETRNÉ OŽIVENIE</p><h3>Patina, ktorú sa oplatí zachovať</h3></div><span class="work-arrow" aria-hidden="true">↗</span></div>
-              <p class="technique-tag"><span></span> Lokálna oprava · šelaková politúra</p>
+              <div class="work-meta"><div><p class="work-type">STOLY · OPRAVA DYHY</p><h3>Masívny jedálenský stôl po starých rodičoch</h3></div><span class="work-arrow" aria-hidden="true">↗</span></div>
+              <p class="technique-tag"><span></span> Oprava dyhy + matný prírodný olej</p>
+              <button class="case-study-trigger" type="button" data-case-open="table">Detail realizácie <span aria-hidden="true">↗</span></button>
+            </article>
+            <article class="work-card" data-category="komody" data-case="dresser">
+              <div class="work-image">
+                <img class="work-photo work-photo-before" src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=1000&q=85" alt="Orechová komoda pred šetrnou renováciou" loading="lazy">
+                <img class="work-photo work-photo-after" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Drevený úložný nábytok po obnove interiéru" loading="lazy">
+                <span class="compare-label compare-label-before">PRED</span><span class="compare-label compare-label-after">PO</span>
+                <span class="compare-divider" aria-hidden="true"></span><input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Porovnanie orechovej komody pred renováciou a po nej">
+              </div>
+              <div class="work-meta"><div><p class="work-type">KOMODY · ŠETRNÁ REŠTAURÁCIA</p><h3>Orechová komoda z 50. rokov</h3></div><span class="work-arrow" aria-hidden="true">↗</span></div>
+              <p class="technique-tag"><span></span> Šelaková politúra + citlivé zachovanie patiny</p>
+              <button class="case-study-trigger" type="button" data-case-open="dresser">Detail realizácie <span aria-hidden="true">↗</span></button>
             </article>
           </div>
-          <p class="portfolio-disclaimer">Ilustračné porovnania povrchovej úpravy, nie zdokumentované realizácie dielne. Fotografie skutočných renovácií doplníme po ich zdokumentovaní.</p>
-          <div class="portfolio-cta"><p>Máte doma podobný kúsok?</p><a class="text-arrow" href="#dopyt">Pošlite nám jeho fotografiu <span aria-hidden="true">↗</span></a></div>
+          <p class="portfolio-note">Fotografie slúžia ako vizuálne ukážky nábytkových premien. Každý kus a výsledný odtieň sú jedinečné.</p>
+          <div class="portfolio-cta"><p>Máte doma kus, ktorý čaká na svoju ďalšiu kapitolu?</p><a class="text-arrow" href="#dopyt">Pošlite nám fotografiu <span aria-hidden="true">↗</span></a></div>
         </div>
       </section>
 
-      <section class="section approach" id="postup" aria-labelledby="approach-title">
+      <section class="section process" id="proces" aria-labelledby="process-title">
         <div class="container">
-          <div class="approach-top">
-            <div>
-              <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> Na čom si zakladáme</p>
-              <h2 id="approach-title">Dôvera v každom<br><span>kroku.</span></h2>
-            </div>
-            <p class="approach-intro">Ku každému kusu pristupujeme individuálne. Vopred si vysvetlíme možnosti, rozsah aj ďalší postup.</p>
+          <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-mark"></span> Ako pracujeme</p><h2 id="process-title">Jasný postup.<br><span>Poctivý výsledok.</span></h2></div><p class="section-intro">Od prvej fotografie až po návrat nábytku domov viete, čo bude nasledovať. Každý krok s vami vopred dohodneme.</p></div>
+          <div class="process-grid">
+            <article class="process-card"><span class="process-number">01</span><div class="process-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="7" y="10" width="34" height="28" rx="4" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="20" r="3" stroke="currentColor" stroke-width="1.8"/><path d="m10 34 10-9 7 6 5-5 6 6" stroke="currentColor" stroke-width="1.8"/></svg></div><h3>Odoslanie fotky</h3><p>Pošlite nám niekoľko záberov nábytku a stručne opíšte, čo by ste chceli obnoviť.</p></article>
+            <article class="process-card"><span class="process-number">02</span><div class="process-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M8 10h32v22H21l-9 7v-7H8V10Z" stroke="currentColor" stroke-width="1.8"/><path d="M16 18h16M16 24h11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><h3>Nezáväzný odhad a konzultácia</h3><p>Prejdeme možnosti renovácie, orientačnú cenu aj čas. Rozsah a konečný rozpočet potvrdíme po posúdení kusu.</p></article>
+            <article class="process-card"><span class="process-number">03</span><div class="process-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="m12 35 3-9L31 10a4 4 0 0 1 6 6L21 32l-9 3Z" stroke="currentColor" stroke-width="1.8"/><path d="m28 13 7 7M10 40h28" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div><h3>Ručná renovácia v dielni</h3><p>Pracujeme s citom pre materiál a pôvodný charakter. O priebehu vás informujeme a zmeny vopred odsúhlasíme.</p></article>
+            <article class="process-card"><span class="process-number">04</span><div class="process-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M6 14h23v20H6zM29 21h7l6 7v6H29z" stroke="currentColor" stroke-width="1.8"/><circle cx="14" cy="36" r="3" stroke="currentColor" stroke-width="1.8"/><circle cx="35" cy="36" r="3" stroke="currentColor" stroke-width="1.8"/></svg></div><h3>Bezpečný dovoz domov</h3><p>Po dohode zabezpečíme dopravu zrenovovaného nábytku späť k vám. Podmienky závisia od lokality a veľkosti kusu.</p></article>
           </div>
-
-          <div class="approach-grid">
-            <article class="approach-card">
-              <span class="approach-number">01</span>
-              <div class="approach-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M12 34 31.5 14.5a4.24 4.24 0 0 1 6 6L18 40h-6v-6Z" stroke="currentColor" stroke-width="1.6"/><path d="m27 19 6 6M10 10h12M10 16h7" stroke="currentColor" stroke-width="1.6"/></svg></div>
-              <h3>Citlivé zachovanie patiny</h3>
-              <p>Pred zásahom posúdime stav a dohodneme sa, ktoré stopy času zachovať. Cieľom je rešpektovať pôvodný charakter nábytku.</p>
-            </article>
-            <article class="approach-card">
-              <span class="approach-number">02</span>
-              <div class="approach-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M24 7c-5.8 7.4-12 15.1-12 22a12 12 0 1 0 24 0c0-6.9-6.2-14.6-12-22Z" stroke="currentColor" stroke-width="1.6"/><path d="M18 30c.5 3.2 2.5 5.1 5.5 5.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-              <h3>Transparentný odhad</h3>
-              <p>Vysvetlíme, čo cenu ovplyvňuje a aké práce navrhujeme. Z fotografií pripravíme úvodný odhad; konečný rozsah potvrdíme po posúdení kusu.</p>
-            </article>
-            <article class="approach-card">
-              <span class="approach-number">03</span>
-              <div class="approach-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M10 37V18l14-9 14 9v19H10Z" stroke="currentColor" stroke-width="1.6"/><path d="M19 37V25h10v12M16 20h.01M24 17h.01M32 20h.01" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-              <h3>Doprava podľa dohody</h3>
-              <p>V dopyte môžete označiť záujem o odvoz a dovoz. Možnosti dopravy aj osobnej obhliadky si potvrdíme podľa lokality a typu nábytku.</p>
-            </article>
-          </div>
-
-          <div class="estimate-panel">
-            <div class="estimate-mark" aria-hidden="true">€</div>
-            <div><p class="estimate-kicker">ČO OVPLYVŇUJE CENU</p><h3>Každý kus je iný.<br>Odhad pripravíme podľa fotografií.</h3></div>
-            <p>Rozsah poškodenia, typ dreva, pôvodná povrchová úprava a požadovaný výsledok. To všetko si prejdeme ešte pred začiatkom prác.</p>
-            <a class="button button-outline" href="#dopyt">Získať úvodný odhad <span aria-hidden="true">↗</span></a>
-          </div>
-
-          <section class="credentials" aria-labelledby="credentials-title">
-            <div class="credentials-heading">
-              <div>
-                <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> Odbornosť a osvedčenia</p>
-                <h3 id="credentials-title">Kvalitu ukazujeme<br><span>poctivou prácou.</span></h3>
-              </div>
-              <p>Konkrétne certifikáty a osvedčenia dielne doplníme po potvrdení. Neuvádzame označenia, ktoré nie sú doložené.</p>
-            </div>
-            <div class="credentials-list">
-              <article><span class="credential-icon" aria-hidden="true">01</span><div><h4>Tradičné techniky</h4><p>Ručné brúsenie a povrchové úpravy volené podľa konkrétneho kusu.</p></div></article>
-              <article><span class="credential-icon" aria-hidden="true">02</span><div><h4>Materiály s rozvahou</h4><p>Oleje, vosky a moridlá vyberáme podľa dreva a požadovaného výsledku.</p></div></article>
-              <article><span class="credential-icon credential-pending" aria-hidden="true">+</span><div><h4>Certifikáty dielne</h4><p>Doplníme po overení. Zverejníme iba platné a doložené osvedčenia.</p></div></article>
-            </div>
-          </section>
+          <div class="process-promise"><span aria-hidden="true">✳</span><p>Žiadne nepríjemné prekvapenia. Pred prácou poznáte dohodnutý rozsah, cenu aj predpokladaný termín.</p></div>
         </div>
       </section>
 
       <section class="quote-section" id="dopyt" aria-labelledby="quote-title">
         <div class="container quote-grid">
           <div class="quote-copy">
-            <p class="eyebrow eyebrow-light"><span class="eyebrow-mark" aria-hidden="true"></span> Prvý krok je jednoduchý</p>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-mark"></span> Kalkulačka dopytu</p>
             <h2 id="quote-title">Každý príbeh<br>sa začína <span>fotkou.</span></h2>
-            <p>Odfoťte nábytok, opíšte nám, čo potrebuje, a my sa vám ozveme s ďalším postupom.</p>
-            <div class="quote-steps">
-              <div><span>01</span><p>Vyplníte pár údajov</p></div>
-              <div><span>02</span><p>Pridáte fotografie</p></div>
-              <div><span>03</span><p>Navrhneme ďalší krok</p></div>
-            </div>
-            <p class="quote-privacy">Fotografie použijeme iba na posúdenie vášho dopytu.</p>
+            <p>Vyplňte krátky formulár a získajte orientačný odhad. Výsledná cena závisí od stavu nábytku a potvrdíme ju po osobnom posúdení.</p>
+            <div class="quote-steps"><div><span>01</span><p>Vyberiete typ nábytku a rozsah prác</p></div><div><span>02</span><p>Priložíte fotografie na posúdenie</p></div><div><span>03</span><p>Dohodneme ďalší postup</p></div></div>
+            <p class="quote-privacy">Fotografie a kontaktné údaje použijeme výhradne na vybavenie vášho dopytu.</p>
           </div>
-
           <form class="quote-form" id="quote-form">
-            <div class="form-heading"><span>ONLINE DOPYT</span><span>ODHAD Z FOTOGRAFIÍ</span></div>
+            <div class="form-heading"><span>NEZÁVÄZNÝ DOPYT</span><span>ORIENTAČNÝ ODHAD</span></div>
             <div class="form-row">
-              <label for="name">Vaše meno <span aria-hidden="true">*</span><input id="name" name="name" autocomplete="name" placeholder="Ako vás oslovíme?" required></label>
-              <label for="email">E-mail <span aria-hidden="true">*</span><input id="email" name="email" type="email" autocomplete="email" placeholder="vas@email.sk" required></label>
-            </div>
-            <div class="form-row">
-              <label for="request-type">Čo potrebujete? <span aria-hidden="true">*</span>
-                <select id="request-type" name="requestType" required>
-                  <option value="renovation">Renováciu nábytku</option>
-                  <option value="consultation">Konzultáciu</option>
-                  <option value="partnership">Spoluprácu pre dizajnéra / architekta</option>
-                </select>
+              <label for="request-type">Typ dopytu
+                <select id="request-type" name="requestType"><option value="renovation">Renovácia nábytku</option><option value="partnership">B2B spolupráca</option></select>
               </label>
               <label for="furniture-type">Typ nábytku
-                <select id="furniture-type" name="furnitureType">
-                  <option value="">Vyberte typ</option>
-                  <option>Stolička alebo kreslo</option>
-                  <option>Stôl</option>
-                  <option>Komoda alebo skriňa</option>
-                  <option>Iný kus</option>
-                </select>
+                <select id="furniture-type" name="furnitureType"><option value="chair">Stolička / kreslo</option><option value="table">Jedálenský stôl</option><option value="dresser">Komoda / skrinka</option><option value="other">Iný solitér</option></select>
               </label>
             </div>
-            <label for="description">Čo by sme mali vedieť? <span aria-hidden="true">*</span>
-              <textarea id="description" name="description" rows="3" placeholder="Opíšte stav, poškodenie alebo svoju predstavu..." required></textarea>
+            <label for="damage-type">Rozsah poškodenia
+              <select id="damage-type" name="damageType"><option value="light">Ľahké oživenie povrchu</option><option value="medium">Stredné poškodenie a oprava spojov</option><option value="full">Kompletná rekonštrukcia</option></select>
             </label>
+            <div class="estimate-box" aria-live="polite" aria-atomic="true">
+              <span class="estimate-label">ORIENTAČNÝ ODHAD CENY A ČASU</span>
+              <div class="estimate-values"><strong id="estimate-price">60 – 120 €</strong><span id="estimate-time">1 – 2 týždne</span></div>
+              <p>Nezáväzný odhad podľa zvoleného typu a rozsahu. Presnú ponuku pripravíme po posúdení nábytku.</p>
+            </div>
+            <label class="check-row" for="transport"><input id="transport" name="transport" type="checkbox"><span class="custom-check" aria-hidden="true"></span><span>Mám záujem o kompletnú dopravu <small>Odvoz a dovoz · príplatok 35 €</small></span></label>
+            <label class="check-row" for="inspection"><input id="inspection" name="inspection" type="checkbox"><span class="custom-check" aria-hidden="true"></span><span>Chcem osobnú obhliadku</span></label>
             <div class="upload-field">
-              <label class="upload-label" for="photos">
-                <span class="upload-icon" aria-hidden="true">+</span>
-                <span><strong>Pridať fotografie</strong><small>Vyberte 1 až 3 fotky · JPG, PNG alebo WebP</small></span>
-                <span class="upload-action">Vybrať súbory</span>
-              </label>
-              <input class="visually-hidden" id="photos" name="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple required>
-              <p class="file-list" id="file-list" aria-live="polite">Bez fotografií</p>
+              <input class="visually-hidden" id="photos" name="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+              <label class="upload-label" for="photos"><span class="upload-icon" aria-hidden="true">+</span><span><strong>Pridať fotografie</strong><small>Vyberte 1 až 3 fotky · JPG, PNG alebo WebP</small></span><span class="upload-action">Vybrať súbory</span></label>
+              <div class="photo-previews" id="photo-previews" aria-live="polite"></div>
+              <p class="file-list" id="file-list" aria-live="polite">Fotografie pomôžu spresniť odhad.</p>
             </div>
-            <label class="check-row" for="transport">
-              <input id="transport" name="transport" type="checkbox">
-              <span class="custom-check" aria-hidden="true"></span>
-              <span>Mám záujem o kompletnú dopravu <small>Odvoz a dovoz nábytku</small></span>
-            </label>
-            <label class="check-row" for="inspection">
-              <input id="inspection" name="inspection" type="checkbox">
-              <span class="custom-check" aria-hidden="true"></span>
-              <span>Chcem sa dohodnúť na osobnej obhliadke</span>
-            </label>
-            <button class="button button-primary form-submit" type="submit">Pripraviť dopyt <span aria-hidden="true">↗</span></button>
-            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
-            <p class="form-note">Povinné polia sú označené <span aria-hidden="true">*</span>. Formulár zatiaľ slúži ako ukážka — odosielanie treba napojiť na e-mail alebo formulárovú službu.</p>
+            <div class="form-row">
+              <label for="name">Meno <span aria-hidden="true">*</span><input id="name" name="name" autocomplete="name" placeholder="Vaše meno" required></label>
+              <label for="email">E-mail <span aria-hidden="true">*</span><input id="email" name="email" type="email" autocomplete="email" placeholder="vas@email.sk" required></label>
+            </div>
+            <label for="description">Poznámka<textarea id="description" name="description" rows="3" placeholder="Čo by sme mali vedieť o vašom nábytku?"></textarea></label>
+            <button class="button button-primary form-submit" type="submit">Odoslať nezáväzný dopyt <span aria-hidden="true">↗</span></button>
+            <p class="form-note">Odoslaním formulára vyjadrujete súhlas s použitím údajov na vybavenie dopytu. Odhad nie je cenovou ponukou.</p>
           </form>
         </div>
       </section>
 
-      <section class="partner-section" id="partneri" aria-labelledby="partner-title">
-        <div class="container partner-inner">
-          <div class="partner-mark" aria-hidden="true">D / P</div>
-          <div class="partner-copy">
-            <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> Pre interiérových dizajnérov a architektov</p>
-            <h2 id="partner-title">Dobré partnerstvo<br>má <span>pevný základ.</span></h2>
-            <p>Hľadáte remeselného partnera pre svoj projekt? Radi s vami preberieme renováciu, povrchové úpravy aj možnosti spolupráce.</p>
-            <a class="button button-primary" href="#dopyt" data-request="partnership">Osloviť dielňu <span aria-hidden="true">↗</span></a>
+      <section class="section partners" id="architekti" aria-labelledby="partner-title">
+        <div class="container">
+          <div class="partner-heading">
+            <div><p class="eyebrow"><span class="eyebrow-mark"></span> Pre interiérových dizajnérov a architektov</p><h2 id="partner-title">Remeselný partner<br>pre <span>váš projekt.</span></h2></div>
+            <p class="section-intro">Prepájame tradičné spracovanie dreva s premyslenými interiérovými riešeniami. Vzorky a termíny plánujeme podľa potrieb vášho projektu.</p>
           </div>
-          <div class="partner-aside">
-            <div><span>01</span><p>Spoločné plánovanie<br>projektov</p></div>
-            <div><span>02</span><p>Konzultácia materiálov<br>a povrchov</p></div>
-            <div><span>03</span><p>Dohodnutý postup<br>a rozsah prác</p></div>
-            <small>Podklady a katalóg pripravíme na vyžiadanie.</small>
+          <div class="partner-content">
+            <div class="finish-panel">
+              <h3>Vzorkovník povrchových úprav</h3>
+              <p class="finish-hint">Vyberte povrch a zistite, kam sa hodí.</p>
+              <div class="finish-list" role="tablist" aria-label="Povrchové úpravy">
+                <button class="finish-option is-active" type="button" role="tab" id="finish-tab-wax" aria-selected="true" aria-controls="finish-detail" tabindex="0" data-finish="wax"><span class="finish-swatch swatch-wax"></span><span>Prírodný včelí vosk</span><span aria-hidden="true">↗</span></button>
+                <button class="finish-option" type="button" role="tab" id="finish-tab-osmo" aria-selected="false" aria-controls="finish-detail" tabindex="-1" data-finish="osmo"><span class="finish-swatch swatch-osmo"></span><span>Tvrdý voskový olej Osmo</span><span aria-hidden="true">↗</span></button>
+                <button class="finish-option" type="button" role="tab" id="finish-tab-shellac" aria-selected="false" aria-controls="finish-detail" tabindex="-1" data-finish="shellac"><span class="finish-swatch swatch-shellac"></span><span>Šelaková politúra</span><span aria-hidden="true">↗</span></button>
+                <button class="finish-option" type="button" role="tab" id="finish-tab-stain" aria-selected="false" aria-controls="finish-detail" tabindex="-1" data-finish="stain"><span class="finish-swatch swatch-stain"></span><span>Morenie dub / orech</span><span aria-hidden="true">↗</span></button>
+              </div>
+            </div>
+            <div class="finish-detail" id="finish-detail" role="tabpanel" aria-labelledby="finish-tab-wax" tabindex="0">
+              <p class="eyebrow"><span class="eyebrow-mark"></span> Povrchová úprava</p>
+              <h3 id="finish-title">Prírodný včelí vosk</h3>
+              <p id="finish-description">Zvýrazní kresbu dreva a zanechá príjemný, prirodzene matný povrch s jemným leskom.</p>
+              <div class="finish-facts"><div><span>ODOLNOSŤ</span><strong id="finish-durability">Jemná · vyžaduje pravidelnú starostlivosť</strong></div><div><span>VHODNÉ PRE</span><strong id="finish-use">Dekoratívny nábytok a menej namáhané plochy</strong></div></div>
+            </div>
           </div>
+          <div class="b2b-banner"><div><p class="eyebrow"><span class="eyebrow-mark"></span> Partnerstvo pre profesionálov</p><h3>Viac možností pre vaše projekty.</h3><p>Partnerská zľava 15 % · prioritné termíny · vzorkovník dreva zdarma</p></div><a class="button button-primary" href="#dopyt" data-request="partnership">Spolupracovať ako B2B partner <span aria-hidden="true">↗</span></a></div>
         </div>
       </section>
 
-      <section class="closing-cta" aria-label="Požiadať o nacenenie">
-        <div class="container closing-inner">
-          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> Starý kus. Nová kapitola.</p>
-          <h2>Čo ak to najlepšie<br>ešte len <span>príde?</span></h2>
-          <a class="button button-primary" href="#dopyt">Povedzte nám o svojom nábytku <span aria-hidden="true">↗</span></a>
+      <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+        <div class="container faq-grid">
+          <div><p class="eyebrow"><span class="eyebrow-mark"></span> FAQ</p><h2 id="faq-title">Dobré vedieť<br><span>vopred.</span></h2><p class="section-intro">Nenašli ste odpoveď? Napíšte nám a radi poradíme.</p><a class="text-arrow" href="#kontakt">Kontaktovať dielňu <span aria-hidden="true">↗</span></a></div>
+          <div class="faq-list">
+            <details class="faq-item"><summary>Ako prebieha nacenenie z fotky?<span aria-hidden="true"></span></summary><p>Pošlite fotografie z viacerých strán a stručný opis želanej obnovy. Na ich základe vám pripravíme nezáväzný orientačný odhad. Konečnú cenu a rozsah prác potvrdíme po posúdení nábytku.</p></details>
+            <details class="faq-item"><summary>Ako dlho trvá renovácia?<span aria-hidden="true"></span></summary><p>Čas závisí od stavu, veľkosti kusu a zvoleného postupu. Po konzultácii vám oznámime predpokladaný termín; pri prácach ho môže ovplyvniť aj čas potrebný na schnutie povrchových úprav.</p></details>
+            <details class="faq-item"><summary>Zabezpečujete odvoz ťažkého nábytku?<span aria-hidden="true"></span></summary><p>Dopravu vieme dohodnúť individuálne podľa rozmerov nábytku a lokality. V dopyte označte záujem o odvoz a dovoz; podmienky a príplatok si s vami potvrdíme vopred.</p></details>
+            <details class="faq-item"><summary>Aká je záruka na prácu?<span aria-hidden="true"></span></summary><p>Na vykonanú prácu poskytujeme 24-mesačnú záruku. Jej podmienky a odporúčanú starostlivosť o konkrétnu povrchovú úpravu vám odovzdáme pri prevzatí nábytku.</p></details>
+          </div>
         </div>
-        <span class="closing-decoration" aria-hidden="true">✳</span>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="container footer-main">
-        <a class="brand footer-brand" href="#uvod" aria-label="Dielňa Druhý život, späť na úvod">
-          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M7 23.5 16 7l9 16.5H7Z" stroke="currentColor" stroke-width="1.7"/><path d="M12 23.5 16 16l4 7.5" stroke="currentColor" stroke-width="1.7"/></svg></span>
-          <span>Druhý život<span class="brand-period">.</span><small>REŠTAURÁTORSKÁ DIELŇA</small></span>
-        </a>
-        <p>Remeslo, ktoré vracia príbehom pokračovanie.</p>
+    <footer class="site-footer" id="kontakt">
+      <div class="container footer-grid">
+        <div class="footer-about"><a class="brand footer-brand" href="#uvod"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M8 31 20 8l12 23H8Z" stroke="currentColor" stroke-width="1.7"/><path d="m14 31 6-12 6 12" stroke="currentColor" stroke-width="1.7"/></svg></span><span>Druhý život<span class="brand-period">.</span><small>REŠTAURÁTORSKÁ DIELŇA</small></span></a><p>Remeslo, ktoré vracia príbehom pokračovanie.</p></div>
+        <div class="footer-contact"><h2>Kontakt a návšteva</h2><address>Druhý život<br>Priemyselná 14<br>010 01 Žilina</address><p><a href="tel:+421905412890">+421 905 412 890</a><br><a href="mailto:info@druhyzivot-dielna.sk">info@druhyzivot-dielna.sk</a></p><p>Po – Pi<br><span>8:00 – 17:00</span></p></div>
+        <div class="footer-links"><h2>Rýchle odkazy</h2><a href="#premeny">Pred a po</a><a href="#proces">Ako pracujeme</a><a href="#dopyt">Kalkulačka dopytu</a><a href="#architekti">Pre architektov</a><a href="#faq">Časté otázky</a></div>
         <a class="footer-top" href="#uvod">Späť na začiatok <span aria-hidden="true">↑</span></a>
       </div>
-      <div class="container footer-bottom"><span>© <span id="current-year">2026</span> Dielňa Druhý život</span><span>Poctivá práca. Dlhý život.</span><a href="#dopyt">Kontaktovať dielňu <span aria-hidden="true">↗</span></a></div>
+      <div class="container footer-bottom"><span>© <span id="current-year">2026</span> Druhý život</span><span>Poctivá práca. Dlhý život.</span><a href="#kontakt">Žilina, Slovensko</a></div>
     </footer>
+
+    <dialog class="confirmation-modal" id="confirmation-modal" aria-labelledby="modal-title">
+      <div class="modal-card">
+        <button class="modal-close" type="button" aria-label="Zavrieť potvrdenie">×</button>
+        <span class="modal-mark" aria-hidden="true">✓</span>
+        <p class="eyebrow"><span class="eyebrow-mark"></span> Dopyt je pripravený</p>
+        <h2 id="modal-title">Ďakujeme,<br><span id="modal-name">tešíme sa na váš príbeh.</span></h2>
+        <p class="modal-summary" id="modal-summary"></p>
+        <p class="modal-note">Toto je ukážková stránka: údaje sa neodosielajú na server. Pred spustením webu treba formulár prepojiť s e-mailom alebo službou na spracovanie dopytov.</p>
+        <button class="button button-primary modal-done" type="button">Rozumiem</button>
+      </div>
+    </dialog>
+    <dialog class="confirmation-modal case-modal" id="case-modal" aria-labelledby="case-modal-title">
+      <div class="modal-card">
+        <button class="modal-close case-modal-close" type="button" aria-label="Zavrieť detail realizácie">×</button>
+        <p class="eyebrow"><span class="eyebrow-mark"></span> Z dielne Druhý život</p>
+        <p class="case-modal-type" id="case-modal-type">RENOVÁCIA NÁBYTKU</p>
+        <h2 id="case-modal-title">Detail realizácie</h2>
+        <dl class="case-details">
+          <div><dt>Pôvodný stav</dt><dd id="case-modal-condition"></dd></div>
+          <div><dt>Použité materiály a postup</dt><dd id="case-modal-method"></dd></div>
+          <div><dt>Doba trvania prác</dt><dd id="case-modal-duration"></dd></div>
+          <div><dt>Orientačná cena realizácie</dt><dd id="case-modal-price"></dd></div>
+        </dl>
+        <p class="case-modal-note">Cena je orientačná. Každý kus má iný stav a presnú ponuku pripravujeme po jeho posúdení.</p>
+        <button class="button button-primary case-quote-button" type="button">Naceniť podobný kus <span aria-hidden="true">↗</span></button>
+      </div>
+    </dialog>
     <script src="script.js"></script>
   </body>
 </html>
